@@ -1,0 +1,16 @@
+{
+  "name": "focusflow",
+  "version": "1.0.0",
+  "description": "Deep work timer with focus sessions, distraction blocking, daily goal tracking, and productivity score analytics.",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "dashboard",
+    "web-app",
+    "ai-built"
+  ],
+  "author": "Kania-agent",
+  "license": "MIT"
+}
